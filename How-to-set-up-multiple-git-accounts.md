@@ -21,9 +21,9 @@
     > ![Screenshot_2022-02-27_16-10-25](https://user-images.githubusercontent.com/15850143/155896304-5a54cc94-2b12-4c1e-b0fa-0373049fe72f.png)
 
     
-2. A file with the extension .pub will be generated. We copy the content of that file.
+2. A file with the extension .pub will be generated. We copy the content of that file. We can use the cat command: cat id_rsa_test.pub
 
-3. Go to GitHub, add a new SSH Key and paste the content. 
+3. We go to GitHub, add a new SSH Key and paste the content.
 
 4. Create a config document and write the next:
 
