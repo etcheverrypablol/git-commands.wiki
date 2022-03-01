@@ -53,3 +53,5 @@
    If a second account has been added, then the SSH link provided by github must be modified. For example, for the file in point 6, if we want to clone a repository we must change the part that says github.com to github-test:
     `git@github-test:etcheverrypablol/git-commands.git`
     
+For more information you can see this [tutorial](https://platzi.com/tutoriales/1557-git-github/4067-configurar-llaves-ssh-en-git-y-github/)
+ or [this one](https://www.damianculotta.com.ar/control-de-versiones/usando-multiples-cuentas-en-github/).
